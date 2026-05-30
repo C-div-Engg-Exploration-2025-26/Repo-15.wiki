@@ -1,43 +1,48 @@
 ### 6.1 2D Sketches of all parts
 
-<img width="720" height="1280" alt="WhatsApp Image 2026-05-30 at 12 53 43 PM" src="https://github.com/user-attachments/assets/68528360-1c95-4d99-a713-263e90a739ec" />
+<img width="564" height="676" alt="WhatsApp Image 2026-05-30 at 2 57 49 PM" src="https://github.com/user-attachments/assets/442f60e9-842e-484a-b94f-f0a0c1f3f65c" />
+
 
 ### Holder
-<img width="720" height="1280" alt="WhatsApp Image 2026-05-30 at 12 54 09 PM" src="https://github.com/user-attachments/assets/54304e87-2ace-47b0-b2fa-af574a047a92" />
+<img width="720" height="602" alt="WhatsApp Image 2026-05-30 at 2 59 17 PM" src="https://github.com/user-attachments/assets/fd403e92-531c-49e1-b210-6d98681914aa" />
 
 
 ### Circular Railsystem
-<img width="720" height="1280" alt="WhatsApp Image 2026-05-30 at 12 55 01 PM" src="https://github.com/user-attachments/assets/bffa06b9-23ac-400a-9332-b30a706bf059" />
-
-
-
+<img width="720" height="697" alt="WhatsApp Image 2026-05-30 at 2 59 52 PM" src="https://github.com/user-attachments/assets/95cacbcd-1da6-4111-bde5-425d6be88c4e" />
 
 
 ### 6.2 3D Modelling
 
 ### 6.2.1 3D parts
 ### DC gear timing
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 23 14 PM" src="https://github.com/user-attachments/assets/c173f1ef-f11c-47bc-b990-aa3dc8da8606" />
+<img width="396" height="449" alt="WhatsApp Image 2026-05-30 at 3 00 34 PM" src="https://github.com/user-attachments/assets/41096cbc-2829-4252-b76b-4682dc63bf6c" />
+
 
 ### Table
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 23 14 PM (1)" src="https://github.com/user-attachments/assets/a9cbd985-89eb-4db3-991c-890eeecbdcff" />
+<img width="396" height="449" alt="WhatsApp Image 2026-05-30 at 3 00 34 PM" src="https://github.com/user-attachments/assets/5961f307-cb69-44ea-be5e-f8636e966032" />
+
 
 ### Slant Base
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 23 14 PM (2)" src="https://github.com/user-attachments/assets/d7d105fc-95c8-4739-9c99-aabd653e77db" />
+<img width="444" height="513" alt="WhatsApp Image 2026-05-30 at 3 02 20 PM" src="https://github.com/user-attachments/assets/b33e5a83-0e09-498e-a6ed-9027363df845" />
+
 
 ### Circular Rail
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 23 15 PM" src="https://github.com/user-attachments/assets/302a4888-9cf9-43e5-aaf7-1138be8e834c" />
+<img width="894" height="554" alt="WhatsApp Image 2026-05-30 at 3 03 04 PM" src="https://github.com/user-attachments/assets/993a3600-a0ac-4152-950e-a39b2d7d733f" />
+
 
 ### Holder
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 23 15 PM (1)" src="https://github.com/user-attachments/assets/a96880bb-efcf-43d2-a019-46e3ae2759c4" />
+<img width="490" height="607" alt="WhatsApp Image 2026-05-30 at 3 04 05 PM" src="https://github.com/user-attachments/assets/73f85802-d767-4f7b-9d50-fef88353223e" />
+
 
 ### SCR
-<img width="1600" height="900" alt="WhatsApp Image 2026-05-30 at 2 23 15 PM (2)" src="https://github.com/user-attachments/assets/36413885-848d-4cf4-9ee8-8249c06ee344" />
+<img width="402" height="325" alt="WhatsApp Image 2026-05-30 at 3 04 52 PM" src="https://github.com/user-attachments/assets/a78137e9-4436-4b1c-8b34-91e635db2c22" />
+
 
 ### 6.2.2 3D Final Model
-<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 2 42 44 PM" src="https://github.com/user-attachments/assets/83bd0b7f-9e03-4d3a-8830-c6c8c3c9281a" />
+<img width="1063" height="638" alt="WhatsApp Image 2026-05-30 at 3 05 34 PM" src="https://github.com/user-attachments/assets/8a763336-b0b0-4417-9fe1-157e1e398396" />
+
 
 ### Bill Of Materials
-<img width="1600" height="900" alt="WhatsApp Image 2026-05-30 at 2 45 30 PM" src="https://github.com/user-attachments/assets/cf82e82a-a0ac-4464-8c6b-fdf4330cba1c" />
+<img width="900" height="1175" alt="WhatsApp Image 2026-05-30 at 3 06 09 PM" src="https://github.com/user-attachments/assets/2e123aab-5d43-4314-acbc-50560a28c322" />
 
  
