@@ -19,7 +19,8 @@
 
 
 ### Table
-<img width="396" height="449" alt="WhatsApp Image 2026-05-30 at 3 00 34 PM" src="https://github.com/user-attachments/assets/5961f307-cb69-44ea-be5e-f8636e966032" />
+<img width="788" height="690" alt="WhatsApp Image 2026-05-30 at 3 01 26 PM" src="https://github.com/user-attachments/assets/7cd1cde8-e25e-46e9-938e-8b0a0368c1b5" />
+
 
 
 ### Slant Base
