@@ -1,15 +1,14 @@
 ### 6.1 2D Sketches of all parts
 
-<img width="564" height="676" alt="WhatsApp Image 2026-05-30 at 2 57 49 PM" src="https://github.com/user-attachments/assets/442f60e9-842e-484a-b94f-f0a0c1f3f65c" />
-
-
 ### Holder
-<img width="788" height="690" alt="WhatsApp Image 2026-05-30 at 3 01 26 PM" src="https://github.com/user-attachments/assets/82f3b1be-3e74-4541-9e2b-5dc2784f4a1e" />
+<img width="720" height="602" alt="WhatsApp Image 2026-05-30 at 2 59 17 PM" src="https://github.com/user-attachments/assets/d7aeddbe-37dc-46fc-8305-3b1a8542b396" />
 
 
+### Circular Rail System
+<img width="720" height="697" alt="WhatsApp Image 2026-05-30 at 2 59 52 PM" src="https://github.com/user-attachments/assets/0b3782eb-6a52-45ba-8f4d-4d54e690caea" />
 
-### Circular Railsystem
-<img width="720" height="697" alt="WhatsApp Image 2026-05-30 at 2 59 52 PM" src="https://github.com/user-attachments/assets/95cacbcd-1da6-4111-bde5-425d6be88c4e" />
+### Supporters
+<img width="339" height="677" alt="WhatsApp Image 2026-05-30 at 3 13 04 PM" src="https://github.com/user-attachments/assets/7e76bf07-ad4b-45f7-b1ca-f0191e07bb59" />
 
 
 ### 6.2 3D Modelling
