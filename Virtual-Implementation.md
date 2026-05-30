@@ -4,7 +4,8 @@
 
 
 ### Holder
-<img width="720" height="602" alt="WhatsApp Image 2026-05-30 at 2 59 17 PM" src="https://github.com/user-attachments/assets/fd403e92-531c-49e1-b210-6d98681914aa" />
+<img width="788" height="690" alt="WhatsApp Image 2026-05-30 at 3 01 26 PM" src="https://github.com/user-attachments/assets/82f3b1be-3e74-4541-9e2b-5dc2784f4a1e" />
+
 
 
 ### Circular Railsystem
