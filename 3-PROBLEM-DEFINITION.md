@@ -38,7 +38,7 @@ Design a portable and reasonable accuracy 3D scanner capable of generating preci
 
 PROBLEM STATEMENT VERSION 1.2
 
-Design a portable and reasonable accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 2 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects. 
+ The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 2 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects. 
 
 3.2 Basic survey and requirements
 
