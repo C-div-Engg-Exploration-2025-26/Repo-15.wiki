@@ -1,13 +1,8 @@
 Need statement:
 
-Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. 
-
-Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 4 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects (around 8–10). 
-
-Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 4 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects (around 8–10). The system must also maintain proper synchronization between image capture and rotational movement. . It should allow users to preview captured images, ensure clear image quality for accurate 3D reconstruction, support mobile camera input .The system should store scanned models safely without data loss and export files in STL/OBJ format. It must  perform full rotation scanning. The scanner should ensure proper coordination between image capture and rotation to generate accurate 3D models.
+3D SCANNER MACHINE
 
 Question and Answer
-
 
 3.2 Basic survey and requirements
 
@@ -21,6 +16,8 @@ Question and Answer
 6. It should connect via type c.
 7. It should be easily reprogrammed to add minor changes and updates
 8. A small training module can be provided.
+
+PROBLEM STATEMENT VERSION 1.1
 
 Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. 
 
@@ -36,7 +33,32 @@ Design a portable and high-accuracy 3D scanner capable of generating precise and
 6. It should scan upto a limit of (30cm)
 7.  It should store multiple scanned objects(around 8-10)
 
+PROBLEM STATEMENT VERSION 1.2
+
 Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 4 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects (around 8–10). 
+
+3.2 Basic survey and requirements
+
+3.3 Identifying client's functions
+
+1. The system must also maintain proper synchronisation between image capture and rotational movement.
+2. It should allow users to preview captured images, ensure clear image quality for accurate 3D reconstruction, support mobile camera input.
+3. The system should store scanned models safely without data loss and export files in STL/OBJ format. It must  perform full rotation scanning
+4. The scanner should ensure proper coordination between image capture and rotation to generate accurate 3D models.
+
+PROBLEM STATEMENT VERSION 1.3
+
+The system must also maintain proper synchronisation between image capture and rotational movement. . It should allow users to preview captured images, ensure clear image quality for accurate 3D reconstruction, support mobile camera input .The system should store scanned models safely without data loss and export files in STL/OBJ format. It must  perform full rotation scanning. The scanner should ensure proper coordination between image capture and rotation to generate accurate 3D models.
+
+PROBLEM STATEMENT FINAL VERSION 
+
+Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. 
+
+Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 4 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects (around 8–10). 
+
+Design a portable and high-accuracy 3D scanner capable of generating precise and detailed 3D models. The scanner should be lightweight and easy to carry, with a simple and user-friendly interface. It must support CAD and 3D printing software and include protective casing to resist dust, minor damage and connect via type C. It should be easily reprogrammed to add minor changes and updates and a small manual training can be provided. The system should be affordable within a budget of ₹5,000–₹6,000 , energy-efficient with low power consumption(20 - 30 watts) . The product should include a minimum one-year warranty along with a user manual.The scanner must complete scanning within 40–60 minutes and operate continuously for up to 4 hours. It should have a scanning limit of approximately 30 cm and be capable of storing multiple scanned objects (around 8–10). The system must also maintain proper synchronisation between image capture and rotational movement. . It should allow users to preview captured images, ensure clear image quality for accurate 3D reconstruction, support mobile camera input .The system should store scanned models safely without data loss and export files in STL/OBJ format. It must  perform full rotation scanning. The scanner should ensure proper coordination between image capture and rotation to generate accurate 3D models.
+
+
 
 
 
