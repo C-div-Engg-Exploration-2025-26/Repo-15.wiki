@@ -4,6 +4,9 @@ Need statement:
 
 Question and Answer
 
+<img width="1399" height="491" alt="Screenshot 2026-06-10 at 4 16 26 PM" src="https://github.com/user-attachments/assets/9bcab84f-d61e-41b7-85c9-0b97f6cf8447" />
+
+
 3.2 Basic survey and requirements
 
 3.3 Identifying client's objectives
