@@ -10,6 +10,9 @@
 
 <img width="1600" height="770" alt="WhatsApp Image 2026-06-02 at 6 57 48 PM" src="https://github.com/user-attachments/assets/19363215-990f-4b3e-99b8-9dd48c37b704" />
 
+GENERATED CONCEPT
+
+<img width="1273" height="204" alt="Screenshot 2026-06-10 at 4 42 24 PM" src="https://github.com/user-attachments/assets/ef688c3f-df5c-483a-8e59-a23e2a61f3f9" />
 
 ### 3.3 Generating concepts
 
@@ -29,7 +32,7 @@ Concept 5
 <img width="1181" height="858" alt="WhatsApp Image 2026-06-02 at 5 12 35 PM" src="https://github.com/user-attachments/assets/af706857-d0be-427c-a2d3-a2aa04a503d5" />
 
 Concept 6
-![WhatsApp Image 2026-06-02 at 5 12 35 PM (2)](https://github.com/user-attachments/assets/7eaf1c5e-f985-4317-a393-4de522917fa9)
+[WhatsApp Image 2026-06-02 at 5 12 35 PM (2)](https://github.com/user-attachments/assets/7eaf1c5e-f985-4317-a393-4de522917fa9)
 
 
 
